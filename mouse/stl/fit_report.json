@@ -1,0 +1,156 @@
+{
+ "params": {
+  "Z_AXIS": 19.46,
+  "Z_LSW": 8.600000000000001,
+  "Z_MSW": 21.27,
+  "X_FACE": -11.5,
+  "BEAM_Z0": 13.0,
+  "XIAO_Y": [
+   37.69999999999879,
+   58.69999999999879
+  ],
+  "USB_Z": 5.15,
+  "wheel_top_surface": 28.76
+ },
+ "interferences": [],
+ "tight_lt_0.3mm": [
+  [
+   "top_shell",
+   "base",
+   0.0,
+   0.0
+  ],
+  [
+   "top_shell",
+   "switch_R",
+   0.0,
+   0.26
+  ],
+  [
+   "base",
+   "sensor_bridge",
+   0.0,
+   0.0
+  ],
+  [
+   "base",
+   "switch_R",
+   0.0,
+   0.0
+  ],
+  [
+   "base",
+   "switch_L",
+   0.0,
+   0.0
+  ],
+  [
+   "base",
+   "xiao",
+   0.0,
+   0.0
+  ],
+  [
+   "base",
+   "sensor_pcb",
+   0.0,
+   0.0
+  ],
+  [
+   "base",
+   "encoder",
+   0.0,
+   0.0
+  ],
+  [
+   "base",
+   "encoder_shaft_nut",
+   0.0,
+   0.0
+  ],
+  [
+   "base",
+   "tact_fwd",
+   0.0,
+   0.0
+  ],
+  [
+   "base",
+   "tact_back",
+   0.0,
+   0.0
+  ],
+  [
+   "sensor_bridge",
+   "switch_M",
+   0.0,
+   0.0
+  ]
+ ],
+ "top_shell_watertight": false,
+ "top_shell_bbox": [
+  [
+   -37.68,
+   -62.78,
+   0.0
+  ],
+  [
+   30.91,
+   62.75,
+   38.5
+  ]
+ ],
+ "base_watertight": true,
+ "base_bbox": [
+  [
+   -35.41,
+   -60.48,
+   0.0
+  ],
+  [
+   28.63,
+   60.45,
+   25.46
+  ]
+ ],
+ "sensor_bridge_watertight": true,
+ "sensor_bridge_bbox": [
+  [
+   -20.5,
+   0.0,
+   8.2
+  ],
+  [
+   20.5,
+   12.0,
+   25.27
+  ]
+ ],
+ "wheel_watertight": true,
+ "wheel_bbox": [
+  [
+   -3.5,
+   15.5,
+   6.98
+  ],
+  [
+   3.5,
+   40.5,
+   31.94
+  ]
+ ],
+ "clearances": {
+  "top_shell~encoder": 1.36,
+  "top_shell~encoder_shaft_nut": 4.1,
+  "top_shell~wheel": 1.89,
+  "top_shell~sensor_bridge": 3.78,
+  "top_shell~xiao": 0.63,
+  "wheel~sensor_bridge": 3.99,
+  "wheel~base": 2.51,
+  "top_shell~switch_L": 0.31,
+  "top_shell~switch_M": 0.35,
+  "top_shell~tact_fwd": 0.35,
+  "encoder~switch_L": 2.5,
+  "sensor_bridge~wheel": 3.99
+ }
+}
